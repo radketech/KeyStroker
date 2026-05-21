@@ -1,0 +1,65 @@
+# ============================================================
+#  KeyStroker Configuration File
+#  Edit the values below to customize KeyStroker.py behavior.
+#  Lines starting with '#' are comments and are ignored.
+# ============================================================
+
+
+# ------------------------------------------------------------
+# LOG_FILE
+#   Path to the input log file that KeyStroker.py will parse.
+#   Use a full path or a filename relative to KeyStroker.py.
+# ------------------------------------------------------------
+
+LOG_FILE = "C:\Program Files (x86)\Steam\steamapps\common\CnCRemastered\log\Input_Log_0.txt"
+
+
+# ------------------------------------------------------------
+# KEY_MAP
+#   Maps Windows Virtual Key (VK) codes to display names.
+#   Format:  <key_code> = <label>
+#
+#   Common VK codes for reference:
+#     16 = Shift     17 = Ctrl      18 = Alt
+#     32 = Space     9  = Tab       13 = Enter
+#     65-90 = A-Z    48-57 = 0-9
+#     112-123 = F1-F12
+#
+#   Add or remove lines to match what your log file captures.
+# ------------------------------------------------------------
+
+[KEY_MAP]
+16 = Shift
+17 = Ctrl
+18 = Alt
+65 = a
+68 = d
+70 = f
+71 = g
+81 = q
+82 = r
+83 = s
+87 = w
+
+
+# ------------------------------------------------------------
+# DESIRED_ORDER
+#   Controls which keys/buttons appear in the timeline plot
+#   and in what vertical order (top to bottom = first to last).
+#
+#   - Use the labels defined in KEY_MAP above, or
+#     the special mouse button names:  Left  Right
+#   - Keys listed here but absent from the log are simply
+#     skipped; keys in the log but not listed here are hidden.
+#   - One entry per line.
+# ------------------------------------------------------------
+
+[DESIRED_ORDER]
+Shift
+a
+s
+g
+q
+Left
+Right
+r

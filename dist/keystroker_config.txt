@@ -1,0 +1,156 @@
+# ============================================================
+#  KeyStroker Configuration File
+#  Edit the values below to customize KeyStroker.py behavior.
+#  Lines starting with '#' are comments and are ignored.
+# ============================================================
+
+
+# ------------------------------------------------------------
+# LOG_FILE
+#   Path to the input log file that KeyStroker.py will parse.
+#   Use a full path or a filename relative to KeyStroker.py.
+# ------------------------------------------------------------
+
+LOG_FILE = "C:\Program Files (x86)\Steam\steamapps\common\CnCRemastered\log\Input_Log_0.txt"
+
+
+# ------------------------------------------------------------
+# KEY_MAP
+#   Maps Windows Virtual Key (VK) codes to display names.
+#   Format:  <key_code> = <label>
+#
+#   To activate a key for tracking, uncomment it (remove the #)
+#   and make sure it also appears in DESIRED_ORDER below.
+#   You can rename any label to whatever makes sense to you.
+# ------------------------------------------------------------
+
+[KEY_MAP]
+
+# --- Modifier keys ---
+16 = Shift
+17 = Ctrl
+18 = Alt
+91 = Win
+
+# --- Whitespace / navigation ---
+8  = Backspace
+9  = Tab
+13 = Enter
+27 = Escape
+32 = Space
+33 = PageUp
+34 = PageDown
+35 = End
+36 = Home
+37 = ArrowLeft
+38 = ArrowUp
+39 = ArrowRight
+40 = ArrowDown
+45 = Insert
+46 = Delete
+
+# --- Number row (0-9) ---
+48 = 0
+49 = 1
+50 = 2
+51 = 3
+52 = 4
+53 = 5
+54 = 6
+55 = 7
+56 = 8
+57 = 9
+
+# --- Letters (A-Z) ---
+65 = a
+66 = b
+67 = c
+68 = d
+69 = e
+70 = f
+71 = g
+72 = h
+73 = i
+74 = j
+75 = k
+76 = l
+77 = m
+78 = n
+79 = o
+80 = p
+81 = q
+82 = r
+83 = s
+84 = t
+85 = u
+86 = v
+87 = w
+88 = x
+89 = y
+90 = z
+
+# --- Numpad ---
+96  = Num0
+97  = Num1
+98  = Num2
+99  = Num3
+100 = Num4
+101 = Num5
+102 = Num6
+103 = Num7
+104 = Num8
+105 = Num9
+106 = Num*
+107 = Num+
+109 = Num-
+110 = Num.
+111 = Num/
+
+# --- Function keys ---
+112 = F1
+113 = F2
+114 = F3
+115 = F4
+116 = F5
+117 = F6
+118 = F7
+119 = F8
+120 = F9
+121 = F10
+122 = F11
+123 = F12
+
+# --- Punctuation / symbols ---
+186 = ;
+187 = =
+188 = ,
+189 = -
+190 = .
+191 = /
+192 = `
+219 = [
+220 = \
+221 = ]
+222 = '
+
+
+# ------------------------------------------------------------
+# DESIRED_ORDER
+#   Controls which keys/buttons appear in the timeline plot
+#   and in what vertical order (top to bottom = first to last).
+#
+#   - Use the labels defined in KEY_MAP above, or
+#     the special mouse button names:  Left  Right
+#   - Keys listed here but absent from the log are simply
+#     skipped; keys in the log but not listed here are hidden.
+#   - One entry per line.
+# ------------------------------------------------------------
+
+[DESIRED_ORDER]
+Shift
+a
+s
+g
+q
+Left
+Right
